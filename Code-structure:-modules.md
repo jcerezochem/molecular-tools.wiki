@@ -7,7 +7,7 @@ There are some basic level modules, that are required by most of the other modul
 * `structure_types`: it does not contain subroutines, but the new data types used throughout. It is probably the most important building module, as it sets how the information will be stored, accessed and passed to subroutines. It defines the pseudo-objects of our chemical world, such as atom (with attributes such as mass, charge, x, y, z...), resmol (residue or molecule with atoms, name...)
 * `alerts`: support for messages (such as "notes" and "fatal" errors) to be called in the main program
 * `constants`: some constants and conversion factors
-* `matrix_mod`: a module with basic (diagonal) matrix manipulations, including diagonalization, and matrix/vector reordering.
+* `matrix_mod`: a module with basic (diagonal) matrix manipulations, including diagonalization, and matrix/vector reordering. A diagonalization version relying on the lapack library is also included.
 * `line_preprocess`: subroutines to manage character based lines, including splitting a character.
 
 The second level modules perform specialized operations, mainly using the data types, constants and conversion factors and matrix subroutines defined in the low level modules. They are:
