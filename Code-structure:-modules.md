@@ -4,7 +4,7 @@ The modules folder includes a f90 file for each module. The organization of the 
 
 There are some basic level modules, that are required for most of the other modules. This modules are not dependent on any other module. They are:
 
-* structure_types: it does not contain subroutines, but the new data types used throughout. It is probably the most important building module, as it sets how the information will be stored, accessed and passed to subroutines. It defines the pseudo-objects of our chemical world, such as atom (with attributes such as mass, charge, x, y, z...), resmol (residue or molecule with atoms, name...)
+* `structure_types`: it does not contain subroutines, but the new data types used throughout. It is probably the most important building module, as it sets how the information will be stored, accessed and passed to subroutines. It defines the pseudo-objects of our chemical world, such as atom (with attributes such as mass, charge, x, y, z...), resmol (residue or molecule with atoms, name...)
 * alerts: support for messages (such as "notes" and "fatal" errors) to be called in the main program
 * constants: some constants and conversion factors
 * matrix_mod: a module with basic (diagonal) matrix manipulations, including diagonalization, and matrix/vector reordering.
