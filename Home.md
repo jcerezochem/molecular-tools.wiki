@@ -4,6 +4,6 @@ Molecular Tools is a buch of Fortran90 modules that undertake a number of basic 
 
 This set of subroutines has been developed during my PhD program, so they might be too rudimentary for advanced purposes, but they can be of some help in order to develop new small projects written in Fortran90 handling chemical information. Such tasks can also be undertaken by means of more advanced parsers such as cclib ([cclib.sourceforge.net](http://cclib.sourceforge.net)) and, in this sense, our contribution is more limited but, because of that, it might be simpler to use. Furthermore, note that this project also adds support for fchk Gaussian files (actually, it is mainly focus on analysing output from such [software](http://www.gaussian.com)).
 
-Enjoy!
+Now, you can explore the [Code structure](https://github.com/jcerezochem/molecular-tools/wiki/Code-structure:-modules) or get a quick view about the [installation process](https://github.com/jcerezochem/molecular-tools/wiki/Installation).
 
-Explore the [Code structure](https://github.com/jcerezochem/molecular-tools/wiki/Code-structure:-modules) or get a quick view about the [installation process](https://github.com/jcerezochem/molecular-tools/wiki/Installation).
+Enjoy!
