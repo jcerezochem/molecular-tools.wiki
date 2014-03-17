@@ -1,3 +1,8 @@
+# Getting the code
+You can download the code from: [https://github.com/jcerezochem/molecular-tools](https://github.com/jcerezochem/molecular-tools) (where a tarbar from the last snapshot is [provided]()). You are encourage to better download the last [stable release]().
+
+# Quick installation guide
+
 The project is packed with auto-tools. Therefore, to proceed with the installation just go to the project root folder and type:
 
 `./configure --prefix /path/to/target/folder`
