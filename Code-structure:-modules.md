@@ -29,3 +29,5 @@ The second level modules perform specialized operations, mainly using the data t
 * `allocation`: routines dealing with allocating atoms/molecule information (deprecated, needs a specific structure_types module that is not supported currently)
 
 Please note that such modules are in constant development and you might encounter serious bugs!
+
+[NEXT: Code structure: tools](https://github.com/jcerezochem/molecular-tools/wiki/Code-structure:-tools)
