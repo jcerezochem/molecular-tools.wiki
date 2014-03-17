@@ -1,4 +1,4 @@
-The subroutines included in the previously described [modules]() are intended to facilitate the development of basic tools to manipulate/analyse chemical data from structure files or chemical software output. In this project, we include some basic tools that can be used as an example and, in some cases can be of some help to perform same basic manipulations from command line.
+The subroutines included in the previously described [modules](https://github.com/jcerezochem/molecular-tools/wiki/Code-structure:-modules) are intended to facilitate the development of basic tools to manipulate/analyse chemical data from structure files or chemical software output. In this project, we include some basic tools that can be used as an example and, in some cases can be of some help to perform same basic manipulations from command line.
 
 The tools are divided in different folders along /src as function of the topic they cover. Concretely, the following folders are included:
 
