@@ -6,4 +6,4 @@ This set of subroutines has been developed during my PhD program, so they might 
 
 Enjoy!
 
-[NEXT: Code structure: modules](https://github.com/jcerezochem/molecular-tools/wiki/Code-structure:-modules)
+Explore the [Code structure](https://github.com/jcerezochem/molecular-tools/wiki/Code-structure:-modules) or get a quick view about the [installation process](https://github.com/jcerezochem/molecular-tools/wiki/Installation).
