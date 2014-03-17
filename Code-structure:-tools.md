@@ -2,10 +2,10 @@ The subroutines included in the previously described [modules](https://github.co
 
 The tools are divided in different folders along /src as function of the topic they cover. Concretely, the following folders are included:
 
-`normal_modes`: tools to generate normal mode animation files and scans
+`src/normal_modes/`: tools to generate normal mode animation files and scans
 * `nm_cartesian`: reads the vibrational analisys from a gaussian log or fchk are uses that information to generate the animation plots and the input scans for gaussian along the normal modes.
 * `nm_internal`: reads the Hessian and gradient from a gaussian log or fchk and perform a vibrational analysis in internal coordinates following the recipes by Wilson-Decius-Cross. Note that only sets of internal coordinates arising from a Z-matrix are allowed.
 
-`bonded_info`: compute bonds&angles from structure files
+`src/bonded_info/`: compute bonds&angles from structure files
 * `calc_RMSD_bonded`: compute all bond lenght, valence angles and dihedral defined along bonded connections and, for each class, computed the RMSD between a two structures (pdb, gro, log, fchk).
 * `geom_param_list`: given a structure file (pdb, gro, log, fchk) list of parameters defined with atom labels, it computes the values for such internal coordinates. It is useful to compare the structures arising for the same molecule using, e.g. different optimization methods. The list is written to a file whose first line is the number of parameters to evaluate and then the parameters given as comma-separated atom labels.
