@@ -13,8 +13,8 @@ There are some basic level modules, that are required by most of the other modul
 The second level modules perform specialized operations, mainly using the data types, constants and conversion factors and matrix subroutines defined in the low level modules. They are:
 
 * `atomic_geom`: basic geometric measurements of atomic systems: bond lengths and valence/dihedral angles
-* `ff_build`: subroutines useful when building a Force Field, such as atom type guessing, bonded information generation
-* `molecular_structure`: routines related to the management of the molecular structure, such as botaining the connectivity pattern or set masses and atom elements
+* `ff_build`: subroutines useful when building a Force Field, such as atom type guessing or bonded information generation
+* `molecular_structure`: routines related to the management of the molecular structure, such as obtaining the connectivity pattern or set masses and atom elements
 * `gro_manage`: write/read gro files and gromacs topology files (top and itp)
 * `pdb_manage`: write/read pdb files (including CONNECT lines)
 * `xyz_manage`: write/read xyz files (includes gaussian .com generation)
