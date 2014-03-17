@@ -1,5 +1,5 @@
 ### Getting the code
-You can download the code from: [https://github.com/jcerezochem/molecular-tools](https://github.com/jcerezochem/molecular-tools). You are encourage to download the last [stable release](https://github.com/jcerezochem/molecular-tools/releases/tag/v0.1).
+You can download the code from: [https://github.com/jcerezochem/molecular-tools](https://github.com/jcerezochem/molecular-tools). You are encouraged to download the last [stable release](https://github.com/jcerezochem/molecular-tools/releases/tag/v0.1).
 
 Of course, it is also possible to clone the git repository:
 
@@ -19,4 +19,4 @@ Up to here all files should be compiled. If you want them in `/path/to/target/fo
 
 It is also possible to install only some selected tools by going directly to the folder containing the desired tools and type the above commands there.
 
-Some codes would need a `lapack` library in your system, so make sure you have one installed.
+Some codes would need a lapack library (e.g. `liblapack.so`) in your system, so make sure you have one installed.
