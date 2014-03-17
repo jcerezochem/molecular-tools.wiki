@@ -19,4 +19,4 @@ Up to here all files should be compiled. If you want them in `/path/to/target/fo
 
 It is also possible to install only some selected tools by going directly to the folder containing the desired tools and type the above commands there.
 
-Some codes would need a lapack library (e.g. `liblapack.so`) in your system, so make sure you have one installed.
+Some codes would need a lapack library (i.e. `liblapack.so`) in your system, so make sure you have one installed.
