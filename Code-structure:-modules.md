@@ -8,7 +8,7 @@ There are some basic level modules, that are required by most of the other modul
 * `alerts`: support for messages (such as "notes" and "fatal" errors) to be called in the main program
 * `constants`: some constants and conversion factors
 * `matrix_mod`: a module with basic (diagonal) matrix manipulations, including diagonalization, and matrix/vector reordering. A diagonalization version relying on the lapack library is also included.
-* `line_preprocess`: subroutines to manage character based lines, including splitting a character.
+* `line_preprocess`: subroutines to manage long characters (lines), such as splitting the line.
 
 The second level modules perform specialized operations, mainly using the data types, constants and conversion factors and matrix subroutines defined in the low level modules. They are:
 
