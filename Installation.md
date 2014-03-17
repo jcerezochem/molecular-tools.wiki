@@ -8,4 +8,6 @@ Up to here all files should be compiled. If you want them in `/path/to/target/fo
 
 `make install`
 
-It is also possible to install only some selected tools by going directly to the folder containing the desired tools and type the avobe commands there.
+It is also possible to install only some selected tools by going directly to the folder containing the desired tools and type the above commands there.
+
+Some codes would need a `lapack` library in your system, so make sure you have one installed.
