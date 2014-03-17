@@ -2,7 +2,7 @@ The present project is mainly intended to provide a set of "standard" routines t
 
 The modules folder includes a f90 file for each module. The organization of the subroutines in the different modules has been done in terms of the similarity of the operations performed. For instance, gro_manage performs basic operations on gromacs structure (gro) and topology (top, itp) files; while gaussian_manage parses information from gaussian log files.
 
-There are some basic level modules, that are required for most of the other modules. This modules are not dependent on any other module. They are:
+There are some basic level modules, that are required by most of the other modules. This modules are not dependent on any other module. They are:
 
 * `structure_types`: it does not contain subroutines, but the new data types used throughout. It is probably the most important building module, as it sets how the information will be stored, accessed and passed to subroutines. It defines the pseudo-objects of our chemical world, such as atom (with attributes such as mass, charge, x, y, z...), resmol (residue or molecule with atoms, name...)
 * `alerts`: support for messages (such as "notes" and "fatal" errors) to be called in the main program
