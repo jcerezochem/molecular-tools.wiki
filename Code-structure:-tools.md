@@ -10,4 +10,8 @@ The tools are divided in different folders along /src as function of the topic t
 * `calc_RMSD_bonded`: compute all bond lenght, valence angles and dihedral defined along bonded connections and, for each class, computed the RMSD between a two structures (pdb, gro, log, fchk).
 * `geom_param_list`: given a structure file (pdb, gro, log, fchk) list of parameters defined with atom labels, it computes the values for such internal coordinates. It is useful to compare the structures arising for the same molecule using, e.g. different optimization methods. The list is written to a file whose first line is the number of parameters to evaluate and then the parameters given as comma-separated atom labels.
 
+`src/build_top/`: a topology generator
+* `build_top`: a topology generator from a structure (gro, pdb) or chemical software output (gaussian, molpro) based on connectivity. Charges are also taken from population analysis or electric field fittings within the QM program.
+
+
 [NEXT: Installation](https://github.com/jcerezochem/molecular-tools/wiki/Installation)
