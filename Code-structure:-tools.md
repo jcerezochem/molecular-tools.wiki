@@ -13,5 +13,10 @@ The tools are divided in different folders along /src as function of the topic t
 `src/build_top/`: a topology generator
 * `build_top`: a topology generator from a structure (gro, pdb) or chemical software output (gaussian, molpro) based on connectivity. Charges are also taken from population analysis or electric field fittings within the QM program.
 
+`src/file_management/`: tools to manipulate structure files
+* `fchk2gro`: a struture file converter from gro,pdb,g96,fchk,log(also the std ori)... to gro,pdb(including connectivity),g96,xyz...
+* `gen_oniom`: generates [Gaussian's ONIOM](http://www.gaussian.com/g_tech/g_ur/k_oniom.htm) input from a GROMACS topology file, index file and pdb/gro snapshots. This could be useful to generate Gaussian inputs from a trajectory. This is still not tested, though!
+
+
 
 [NEXT: Installation](https://github.com/jcerezochem/molecular-tools/wiki/Installation)
