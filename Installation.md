@@ -1,5 +1,5 @@
 ### Getting the code
-You can download the code from: [https://github.com/jcerezochem/molecular-tools](https://github.com/jcerezochem/molecular-tools). You are encouraged to download the last [stable release](https://github.com/jcerezochem/molecular-tools/releases/tag/v0.1.1). Get either the zip or tar.gz and unpack it.
+You can download the code from: [https://github.com/jcerezochem/molecular-tools](https://github.com/jcerezochem/molecular-tools). You are encouraged to download the last [stable release](https://github.com/jcerezochem/molecular-tools/releases/tag/v0.1.2). Get either the zip or tar.gz and unpack it.
 
 Of course, it is also possible to clone the git repository:
 
