@@ -9,14 +9,24 @@ Of course, it is also possible to clone the git repository:
 
 The project is packed with auto-tools. Therefore, to proceed with the installation just go to the project root folder and type:
 
-`./configure --prefix /path/to/target/folder`
+`./configure --prefix=/path/to/target/folder`
+
+The option `--prefix` is mandatory, since the default will almost for sure give an error.
 
 `make`
 
-Up to here all files should be compiled. If you want them in `/path/to/target/folder/bin` type:
+Up to here all files should have been compiled. If you want them in `/path/to/target/folder/bin` type:
 
 `make install`
 
 It is also possible to install only some selected tools by going directly to the folder containing the desired tools and type the above commands there.
 
-Some codes would need a lapack library (i.e. `liblapack.so`) in your system, so make sure you have one installed.
+Some codes would need a lapack library (i.e. `liblapack.so`) in your system, so make sure you have one installed. The LAPACK implementation within Intel MKL library can also be used. In order to do it, first, you should make the MKL library path visible to the compiler. To that end you may write:
+
+`export LIBRARY_PATH=$LIBRARY_PATH:/path/to/mkl/lib`
+
+The `./configure` script have some support to allow the use of MKL libraries instead of `liblapac.so`, to enable it type:
+
+`./configure --prefix=/path/to/target/folder --with-mkl`
+
+Then proceed with the installation as explained above.
