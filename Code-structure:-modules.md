@@ -1,6 +1,6 @@
-The present project is mainly intended to provide a set of "standard" routines to manipulate chemical information, therefore the /src/modules folder can be considered the core of the project. The different tools are "simply" and application of the introduced paradigm.
+The present project is mainly intended to provide a set of "standard" routines to manipulate chemical information. Therefore the /src/modules folder, where the modules containing such subroutines are placed, can be considered the core of the project. The different tools are "simply" and application of the proposed paradigm.
 
-The modules folder includes a f90 file for each module. The organization of the subroutines in the different modules has been done in terms of the similarity of the operations performed. For instance, gro_manage performs basic operations on gromacs structure (gro) and topology (top, itp) files; while gaussian_manage parses information from gaussian log files.
+The modules folder includes a f90 file for each module. The organization of the subroutines in the different modules has been done in terms of the similarity of the operations performed. For instance, gro_manage performs basic operations on Gromacs structure (gro) and topology (top, itp) files; while gaussian_manage parses information from Gaussian log files.
 
 There are some basic level modules, that are required by most of the other modules. This modules are not dependent on any other module. They are:
 
@@ -28,6 +28,6 @@ The second level modules perform specialized operations, mainly using the data t
 * `symmetry_mod_notypes`: subroutines to detect symmetry and identify equivalent atoms (version not depending on structure_types)
 * `allocation`: routines dealing with allocating atoms/molecule information (deprecated, needs a specific structure_types module that is not supported currently)
 
-Please note that such modules are in constant development and you might encounter serious bugs!
+Please note that such modules are in constant development and you might encounter some bugs!
 
 [NEXT: Code structure: tools](https://github.com/jcerezochem/molecular-tools/wiki/Code-structure:-tools)
