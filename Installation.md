@@ -25,7 +25,7 @@ Some codes would need a lapack library (i.e. `liblapack.so`) in your system, so 
 
 `export LIBRARY_PATH=$LIBRARY_PATH:/path/to/mkl/lib`
 
-If you have the `locate` utility, the path to MKL can be find by `locate libmkl_intel_lp64`.
+If you have the `locate` utility, the path to MKL can be find by `locate libmkl_intel_lp64.so`.
 
 The `./configure` script have some support to allow the use of MKL libraries instead of `liblapac.so`, to enable it type:
 
