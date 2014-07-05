@@ -21,6 +21,7 @@ The second level modules perform specialized operations, mainly using the data t
 * `gaussian_manage`: parse gaussian log files
 * `gaussian_manage_notypes`: parse gaussian log files (version not depending on structure_types)
 * `gaussian_fchk_manage`: parse gaussian log files (most routines do not use structure_types)
+* `molcas_UnSym_manage`: parse molcas UnSym files (still under development)
 * `molpro_manage`: parse Molpro output files (limited functionality)
 * `internal_module`: subroutines dealing with internal coordintes including Wilson matrix manipulation and GF method solver.
 * `zmat_manage`: some basic manipulations dealing with Cartesian to Z-matrix transformations. 
