@@ -17,6 +17,9 @@ The tools are divided in different folders along /src as function of the topic t
 * `fchk2gro`: a structure file converter from gro, pdb, g96, fchk, log(also the std ori)... to gro, pdb(including connectivity), g96, xyz... Kind of Babel with some support to Gaussian fchk and log files. 
 * `gen_oniom`: generates [Gaussian's ONIOM](http://www.gaussian.com/g_tech/g_ur/k_oniom.htm) input from a GROMACS topology file, index file and pdb/gro snapshots. This could be useful to generate Gaussian inputs from a trajectory. This is still not tested, though!
 
+`src/vibrations/`: 
+* `check_diag`: diagonalize a Hessian provided within a gaussian log/fchk files or molcas UnSym file. Mainly intended to test diagonalization subroutines provided.
+
 
 
 [NEXT: Installation](https://github.com/jcerezochem/molecular-tools/wiki/Installation)
