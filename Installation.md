@@ -7,11 +7,13 @@ Of course, it is also possible to clone the git repository:
 
 ### Quick installation guide
 
-The project is packed with auto-tools. Therefore, to proceed with the installation just go to the project root folder and type:
+The project is packed with auto-tools. But since this repository does not contain the distributed package (instead, it contains all the development tree), you would have to use autoconf/automake first. To do so (providing you have these tools installed, simply run the `autotoolize` script, included in the root folder. This would create adequate `configure` and `Makefile`s for your system. Before going applying the script you may want to change the `AC_PREFIX_DEFAULT` variable in `configure.ac` (change the path or simply remove it). Note that `autotoolize.sh` does also a trick to fix the check for intel MKL libraries.
+
+After that, proceed with the installation the usual way:
 
 `./configure --prefix=/path/to/target/folder`
 
-The option `--prefix` is mandatory, since the default will almost for sure give an error.
+The option `--prefix` is mandatory if you did not change `AC_PREFIX_DEFAULT`, since the actual default will almost for sure give an error.
 
 `make`
 
@@ -30,7 +32,3 @@ If you have the `locate` utility, the path to MKL can be find by `locate libmkl_
 The `./configure` script have some support to allow the use of MKL libraries instead of `liblapac.so`, to enable it type:
 
 `./configure --prefix=/path/to/target/folder --with-mkl`
-
-In order to test MKL, several libraries need to be called together. Within the `autoconf` procedure, I couldn't make it work properly and so I used a shortcut, consisting in post-processing the `./configure` script once it is generated. Therefore, the `./configure` script provided in the distribution cannot be generated from the corresponding `./configure.ac`. This could be a problem if your autotools version is not the same used to generate the distribution. In such a case, your system will probably re-generate `./configure` from `./configure.ac`. This new `./configure` needs to be patch following the mentioned shortcut to make it work. To allow this possibility, the script `autotoolize.sh` (which performs `autoconf` and modifies `configure` afterwards) is provided and should be run, either from the root directory (`./autotoolize.sh`) or from any project folder (`../../autotoolize.sh`).
-
-If you make it work, proceed with the installation as explained above.
