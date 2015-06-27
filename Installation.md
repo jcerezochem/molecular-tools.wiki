@@ -23,7 +23,7 @@ Up to here all files should have been compiled. If you want them in `/path/to/ta
 
 It is also possible to install only some selected tools by going directly to the folder containing the desired tools and type the above commands there.
 
-Some codes would need a lapack library (i.e. `liblapack.so`) in your system, so make sure you have one installed. The LAPACK implementation within Intel MKL library can also be used (currently, only 64bit versions are supported). In order to do it, first, you should make the MKL library path visible to the compiler. To that end you may write:
+Some codes would need a lapack library (i.e. `liblapack.so`) in your system, so make sure you have one installed. The LAPACK implementation within Intel MKL library can also be used (currently, only 64bit versions are supported by the configure script). In order to do it, first, you should make the MKL library path visible to the compiler. To that end you may write:
 
 `export LIBRARY_PATH=$LIBRARY_PATH:/path/to/mkl/lib`
 
